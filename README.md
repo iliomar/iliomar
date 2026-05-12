@@ -1,56 +1,24 @@
-<!--
-Profile README for iliomar/iliomar
-Theme: Puerto Rico + nature + physics + machine learning
--->
-
 <div align="center">
 
-# 🌿 Hi, I'm Iliomar 👋  
-### Physics Graduate Student | CMS Experiment | Machine Learning for High-Energy Physics  
-
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0B3D2E,50:2E8B57,100:A7C957&height=180&section=header&text=Exploring%20Nature,%20Code,%20and%20the%20Universe&fontSize=32&fontColor=ffffff&animation=fadeIn)
+<img width="100%" src="./imgs/ghp_image.png" />
 
 </div>
 
 ---
 
-## About Me
+<div align="center">
 
-I’m **Iliomar**, a physics graduate student from **Puerto Rico**, born and raised 🇵🇷.  
+### Physics Graduate Student | CMS Experiment | Machine Learning for High-Energy Physics
 
-I started my academic journey in **geology**, exploring Earth’s history, rocks, mountains, and the natural world. Eventually, I switched to the *dark side* — **physics** — where I now explore the fundamental structure of matter, the universe, and possible hidden sectors of nature.
+[![UPRM Email](https://img.shields.io/badge/UPRM%20Email-0B3D2E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iliomar.rodriguez@upr.edu)
+[![Personal Email](https://img.shields.io/badge/Personal%20Email-2E8B57?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iliomar2940@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-344E41?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iliomar)
 
-I love the connection between **science, programming, music, and the natural world**. Whether it is hiking through green mountains, thinking about dark matter, writing code, or playing classical guitar, I enjoy asking questions about how things work and how they are connected.
-
----
-
-##  Current Research and Projects
-
-### CMS Experiment and Dark Sector Searches  
-I work in experimental high-energy physics with the **CMS Experiment**, focusing on dark sector searches and exotic signatures such as **Emerging Jets**.
-
-### Machine Learning for Trigger Efficiency Modeling  
-I am working on modeling **Run 3 trigger efficiencies** for Emerging Jet signals using machine learning. The goal is to understand how multiple LLP-sensitive triggers behave in a high-dimensional feature space.
-
-
-### 🌊 Pileup Mitigation and Jet Image Learning  
-I am also interested in machine learning methods for HEP reconstruction, including **PUMML/PUPPI-style pileup mitigation**, jet images, and deep learning for collider data.
+</div>
 
 ---
 
-## Currently Learning
-
-- Normalizing flows  
-- Flow matching  
-- Generative modeling  
-- Large Language Models  
-- Deep learning for high-energy physics  
-- Advanced Python workflows for scientific computing  
-- Piano   
-
----
-
-## Tools and Skills
+## Tools & Skills
 
 <div align="center">
 
@@ -58,74 +26,65 @@ I am also interested in machine learning methods for HEP reconstruction, includi
 ![C++](https://img.shields.io/badge/C++-2E8B57?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![ROOT](https://img.shields.io/badge/ROOT-386641?style=for-the-badge&logo=root&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-588157?style=for-the-badge&logo=pytorch&logoColor=white)
-![Git](https://img.shields.io/badge/Git-3A5A40?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-344E41?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-3A5A40?style=for-the-badge&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-6A994E?style=for-the-badge&logo=jupyter&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-31572C?style=for-the-badge&logo=latex&logoColor=white)
+![Coffea](https://img.shields.io/badge/Coffea-4F772D?style=for-the-badge)
+![uproot](https://img.shields.io/badge/uproot-90A955?style=for-the-badge)
 
 </div>
 
----
 
-## Research Interests
+<h1 align="center">Hey 👋What's Up?</h1>
 
-```text
-High-Energy Physics
-Dark Sector Searches
-Emerging Jets
-Machine Learning for HEP
-Trigger Efficiency Modeling
-Generative Modeling
-Normalizing Flows
-Computational Physics
-Scientific Software
-````
-
----
-
-## A Little More About Me
-
-* 🌎 Born and raised in **Puerto Rico**
-* 🥾 Ask me about **hiking**, nature, and beautiful places to explore
-* 🎸 Classical guitarist, although physics has taken most of my practice time
-* 🎹 Currently learning piano
-* 💻 I love programming and building scientific tools
-* 🧬 Started in geology, then switched to physics
-* 👽 Ask me about space, music, dark matter, anime, sports, coding, or life
-* 🤝 I love science collaborations and interdisciplinary ideas
-* 🎼 Long-term idea: building software that can write a full music score while someone is playing
-
----
-
-## What I Like Thinking About
-
-> How do we use code, detectors, telescopes, mathematics, and machine learning to understand nature?
-
-I am especially interested in the places where different fields meet:
-**particle physics + machine learning**,
-**astronomy + computation**,
-**music + software**,
-and **nature + scientific curiosity**.
-
----
-
-## Reach Me
+###
 
 <div align="center">
-
-[![Email UPRM](https://img.shields.io/badge/UPRM%20Email-0B3D2E?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:iliomar.rodriguez@upr.edu)
-[![Personal Email](https://img.shields.io/badge/Personal%20Email-2E8B57?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:iliomar2940@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-344E41?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/iliomar)
-
+  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="60" alt="storybook logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=graphql" height="60" alt="graphql logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=go" height="60" alt="go logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=rust" height="60" alt="rust logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=nestjs" height="60" alt="nestjs logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
 </div>
 
----
-
-## GitHub Stats
+###
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=iliomar&show_icons=true&theme=merko&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iliomar&layout=compact&theme=merko&hide_border=true" />
-
+  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
+  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
+  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
+  <img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&label=&color=0A0A0A&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="devto logo"  />
 </div>
+
+###
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=maurodesouza&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/trophy-output/trophy.svg" height="150" alt="trophy graph"  />
+</div>
+
+###
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/pacman-contribution-graph.svg">
+</picture>
+
+###
